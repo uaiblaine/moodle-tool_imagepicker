@@ -11,7 +11,8 @@ Requirements
 
 This plugin requires Moodle 5.0+ and is supported on Moodle 5.0 to 5.3.
 
-This repository is a fork of [moodle-an-hochschulen/moodle-tool_imagepicker](https://github.com/moodle-an-hochschulen/moodle-tool_imagepicker). It adds Moodle 5.3 support, a Brazilian Portuguese language pack (delivered to sites through AMOS, not in the package) and two element options which limit the size of a cropped image (`cropmaxwidth` and `cropmaxheight`, see below).
+This repository is a fork of [moodle-an-hochschulen/moodle-tool_imagepicker](https://github.com/moodle-an-hochschulen/moodle-tool_imagepicker). It adds Moodle 5.3 support, a Brazilian Portuguese language pack (in this repository's downloads and release zips; sites that install from the plugins directory get it through AMOS) and two element options which limit the size of a
+cropped image (`cropmaxwidth` and `cropmaxheight`, see below).
 
 
 Motivation for this plugin
